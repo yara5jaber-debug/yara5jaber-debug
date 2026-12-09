@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Yara Jaber — Developer and Computer Systems Engineer</title>
+  <desc id="description">A warm beige and berry wine branded banner with an abstract engineering network motif.</desc>
+  <rect width="1200" height="340" rx="18" fill="#F3E6D5"/>
+  <rect x="0" y="0" width="14" height="340" rx="7" fill="#70152F"/>
+  <path d="M66 62h72" stroke="#70152F" stroke-width="4" stroke-linecap="round"/>
+  <text x="66" y="145" fill="#2D1C18" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="2">YARA JABER</text>
+  <text x="68" y="194" fill="#70152F" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">FULL-STACK DEVELOPER</text>
+  <text x="68" y="222" fill="#70152F" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">COMPUTER SYSTEMS ENGINEER</text>
+  <text x="68" y="278" fill="#2D1C18" font-family="Georgia, 'Times New Roman', serif" font-size="25">Building Digital Experiences That Matter.</text>
+  <path d="M810 76h312M810 132h222M810 188h290M810 244h184" fill="none" stroke="#D8C6B3" stroke-width="1"/>
+  <path d="M850 76v112l92 56 90-112 90 112" fill="none" stroke="#70152F" stroke-width="2" opacity=".8"/>
+  <path d="M850 76l92 112h90l90-112" fill="none" stroke="#2D1C18" stroke-width="1.5" opacity=".45"/>
+  <circle cx="850" cy="76" r="7" fill="#70152F"/>
+  <circle cx="850" cy="188" r="5" fill="#2D1C18"/>
+  <circle cx="942" cy="188" r="7" fill="#70152F"/>
+  <circle cx="1032" cy="76" r="5" fill="#2D1C18"/>
+  <circle cx="1032" cy="188" r="7" fill="#70152F"/>
+  <circle cx="1122" cy="76" r="7" fill="#70152F"/>
+  <circle cx="1122" cy="244" r="5" fill="#2D1C18"/>
+  <text x="810" y="300" fill="#70152F" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3">ENGINEERING / 01</text>
+</svg>
