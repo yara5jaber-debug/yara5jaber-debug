@@ -41,11 +41,12 @@ Full-Stack Developer and Computer Systems Engineer focused on practical web appl
     </td>
     <td valign="top">
       <h3>EduTrack — Learning Platform</h3>
-      <p>An educational platform demo. Its source repository is private, so implementation details and technologies are not listed here.</p>
+      <p>An educational platform for exploring courses, watching lessons, tracking progress, writing notes, reviewing assignments, and managing a learning schedule.</p>
       <p>
         <a href="https://edutrack-wine.vercel.app">EduTrack public demo</a> ·
-        <a href="https://github.com/yara5jaber-debug/edutrack">EduTrack source repository (private)</a>
+        <a href="https://github.com/yara5jaber-debug/edutrack">EduTrack repository</a>
       </p>
+      <p><strong>Stack:</strong> Next.js, TypeScript, Tailwind CSS, TanStack Query, React Hook Form, Zod.</p>
     </td>
   </tr>
   <tr>
@@ -74,7 +75,7 @@ Full-Stack Developer and Computer Systems Engineer focused on practical web appl
 | --- | --- | --- |
 | Eyrim | A perfume-brand concept site with a journal, brand story, and fragrance collection. Built with HTML and CSS. | [Eyrim repository](https://github.com/yara5jaber-debug/Eyrim) |
 | Prayer Times | A city-based prayer-times page using the Aladhan API. Built with JavaScript and Axios. | [Prayer Times demo](https://prayer3times.netlify.app) · [Prayer Times repository](https://github.com/yara5jaber-debug/PrayerTimes) |
-| Photography Booking | An Arabic booking interface for selecting photography services, session lengths, and time slots. Scheduling state is handled in the browser. | [Photography Booking repository](https://github.com/yara5jaber-debug/appointment-booking-js) |
+| Photography Booking | An Arabic booking interface for selecting photography services, session lengths, and time slots. Scheduling state is handled in the browser. | [Photography Booking demo](https://yara-photography-booking.netlify.app) · [Photography Booking repository](https://github.com/yara5jaber-debug/appointment-booking-js) |
 
 ## Technologies
 
